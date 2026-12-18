@@ -2,6 +2,7 @@
 
 <p>
   <img align="left" hspace="20" src="Resources/AppIcon.png" width="200" alt="AWS Auto Approve icon: a browser window with a green approval tick" />
+  <a href="docs/INSTALL.md#requirements"><img alt="Platform: macOS 14+ · ARM64 and Intel" src="https://img.shields.io/badge/apple-macOS%2014%2B%20%C2%B7%20ARM64%20and%20Intel-lightgrey?logo=apple&amp;logoColor=white" /></a>
   <a href="https://github.com/stephenlclarke/aws-auto-approve/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI" src="https://github.com/stephenlclarke/aws-auto-approve/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
   <a href="https://github.com/stephenlclarke/aws-auto-approve/actions/workflows/unit-tests.yml?query=branch%3Amain"><img alt="Unit Tests" src="https://github.com/stephenlclarke/aws-auto-approve/actions/workflows/unit-tests.yml/badge.svg?branch=main" /></a>
   <a href="https://github.com/stephenlclarke/aws-auto-approve/actions/workflows/codeql.yml?query=branch%3Amain"><img alt="CodeQL" src="https://github.com/stephenlclarke/aws-auto-approve/actions/workflows/codeql.yml/badge.svg?branch=main" /></a>
