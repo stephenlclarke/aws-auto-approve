@@ -10,7 +10,7 @@
     "test": "node --test Tests/Release/*.test.mjs"
   },
   "devDependencies": {
-    "@semantic-release/commit-analyzer": "13.0.1",
+    "@semantic-release/commit-analyzer": "14.0.0",
     "@semantic-release/release-notes-generator": "14.1.1",
     "conventional-changelog-conventionalcommits": "9.1.0",
     "semver": "7.7.3"
